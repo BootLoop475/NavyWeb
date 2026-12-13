@@ -1,0 +1,24 @@
+NaVy3Pro Browser: trình duyệt gọn nhẹ chạy trên máy tính (Windows, macOS, Linux)
+
+CÁCH CHẠY TRÊN WINDOWS
+1. Cài Python 3.10 trở lên từ python.org (tick "Add Python to PATH").
+2. Để 3 file navy3pro_browser.py, chay_trinh_duyet.bat, requirements.txt cùng một thư mục.
+3. Nhấp đúp chay_trinh_duyet.bat. Lần đầu sẽ tải thư viện (khoảng 150 MB), các lần sau mở ngay.
+
+PHÍM TẮT
+Ctrl+T tab mới | Ctrl+W đóng tab | Ctrl+Shift+T mở lại tab đã đóng
+Ctrl+L thanh địa chỉ | F5 hoặc Ctrl+R tải lại | Alt+Trái/Phải lùi, tiến
+Ctrl+Tab đổi tab | Ctrl + / - / 0 phóng to, thu nhỏ, đặt lại | Ctrl+F tìm trong trang | F11 toàn màn hình
+
+TÍNH NĂNG
+- Trang chủ và tìm kiếm mặc định là web NaVy3Pro của bạn (gõ từ khóa vào thanh địa chỉ để tìm).
+- Tab nền tự "đóng băng" sau 30 giây và được giải phóng bộ nhớ sau 10 phút để nhẹ máy.
+- Trang bị treo sẽ tự tải lại tối đa 3 lần. Tự mở lại các tab của lần trước. Tải file về thư mục Downloads.
+
+TÙY CHỈNH: mở navy3pro_browser.py, sửa các dòng ở mục "Cấu hình" trên cùng
+(HOME_URL, SEARCH_URL đổi sang Google/Bing, FREEZE_AFTER_SEC...).
+
+LƯU Ý
+- Trình duyệt dùng lõi Chromium của Qt nên dung lượng và RAM không thể nhỏ bằng mức "siêu nhẹ" thật sự.
+  Phần nhẹ nằm ở mã nguồn gọn và cách tự ngủ tab nền.
+- Chưa có: tiện ích mở rộng, đồng bộ tài khoản, quản lý mật khẩu, trình quản lý tải xuống, chế độ ẩn danh.
